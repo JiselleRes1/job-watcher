@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-11-28T18:58:59Z",
+  "run_time": "2026-11-29T19:23:00Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 20,
-  "open": 8123,
-  "new_today": 11,
-  "removed_today": 47,
+  "days_with_success": 21,
+  "open": 7977,
+  "new_today": 15,
+  "removed_today": 161,
   "sources": [
     {
       "name": "tyson",
       "ok": true,
-      "count": 696
+      "count": 694
     },
     {
       "name": "walmart",
       "ok": true,
-      "count": 528
+      "count": 525
     },
     {
       "name": "jbhunt",
@@ -24,7 +24,7 @@
     {
       "name": "att",
       "ok": true,
-      "count": 1132
+      "count": 1025
     },
     {
       "name": "mckesson",
@@ -34,7 +34,7 @@
     {
       "name": "toyota",
       "ok": true,
-      "count": 126
+      "count": 125
     },
     {
       "name": "kimberlyclark",
@@ -44,17 +44,17 @@
     {
       "name": "ti",
       "ok": true,
-      "count": 927
+      "count": 919
     },
     {
       "name": "rtx",
       "ok": true,
-      "count": 346
+      "count": 344
     },
     {
       "name": "kraftheinz",
       "ok": true,
-      "count": 950
+      "count": 952
     },
     {
       "name": "smucker",
@@ -64,7 +64,7 @@
     {
       "name": "conagra",
       "ok": true,
-      "count": 202
+      "count": 201
     },
     {
       "name": "clorox",
@@ -74,12 +74,12 @@
     {
       "name": "mondelez",
       "ok": true,
-      "count": 1402
+      "count": 1377
     },
     {
       "name": "colliers",
       "ok": true,
-      "count": 277
+      "count": 278
     }
   ]
 }
