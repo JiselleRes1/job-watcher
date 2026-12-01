@@ -1,0 +1,80 @@
+{
+  "run_time": "2026-12-01T00:08:20Z",
+  "sources": [
+    {
+      "name": "tyson",
+      "ok": true,
+      "count": 633
+    },
+    {
+      "name": "walmart",
+      "ok": true,
+      "count": 518
+    },
+    {
+      "name": "jbhunt",
+      "ok": true,
+      "count": 407
+    },
+    {
+      "name": "att",
+      "ok": true,
+      "count": 1051
+    },
+    {
+      "name": "mckesson",
+      "ok": true,
+      "count": 673
+    },
+    {
+      "name": "toyota",
+      "ok": true,
+      "count": 130
+    },
+    {
+      "name": "kimberlyclark",
+      "ok": true,
+      "count": 136
+    },
+    {
+      "name": "ti",
+      "ok": true,
+      "count": 889
+    },
+    {
+      "name": "rtx",
+      "ok": true,
+      "count": 341
+    },
+    {
+      "name": "kraftheinz",
+      "ok": true,
+      "count": 944
+    },
+    {
+      "name": "smucker",
+      "ok": true,
+      "count": 119
+    },
+    {
+      "name": "conagra",
+      "ok": true,
+      "count": 193
+    },
+    {
+      "name": "clorox",
+      "ok": true,
+      "count": 202
+    },
+    {
+      "name": "mondelez",
+      "ok": true,
+      "count": 1350
+    },
+    {
+      "name": "colliers",
+      "ok": true,
+      "count": 280
+    }
+  ]
+}
