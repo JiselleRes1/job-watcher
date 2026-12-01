@@ -52,7 +52,8 @@ python -m pipeline.run --no-issue      # skips the GitHub Issue step
 | `pipeline/title_rule.py` | The title rule that marks a posting `in_role` |
 | `pipeline/build.py` | Builds `data/history.csv` from `data/raw/` (first-seen, last-seen, removed, reopened logic) |
 | `pipeline/run.py` | The daily run: fetch, build, status file, Issues |
-| `tests/` | pytest suite: source conversion, title rule, history logic, run behaviour |
+| `pipeline/__init__.py` | Marks `pipeline` as a Python package |
+| `tests/test_sources.py`, `tests/test_title_rule.py`, `tests/test_build.py`, `tests/test_run.py` | pytest suite: source conversion, the title rule, first-seen / last-seen / removed logic, run behaviour |
 | `.github/workflows/daily.yml` | Runs the pipeline every day at 11:17 UTC and commits the data |
 | `.github/workflows/tests.yml` | Runs the tests on every push |
 | `data/raw/<date>/<source>.json.gz` | What each source returned that day |
@@ -65,6 +66,8 @@ python -m pipeline.run --no-issue      # skips the GitHub Issue step
 | `app.js`, `style.css` | Shared navigation, data loading, fonts and colors (the North Pole theme) |
 | `theme.js` | Decoration: falling snow, freeze-over page transitions, Santa's sleigh, sparkles (off when the visitor prefers reduced motion) |
 | `manifest.webmanifest`, `sw.js`, `icon-*.png` | Makes the site installable and usable offline |
+| `.gitignore` | Keeps caches and virtual environments out of the repository |
+| `README.md` | This file |
 | `requirements.txt` | Python dependencies (`pytest`; the pipeline itself uses only the standard library) |
 
 ## Sources
