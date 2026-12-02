@@ -1,85 +1,85 @@
 {
-  "run_time": "2026-12-01T00:08:20Z",
+  "run_time": "2026-12-02T09:05:57Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 22,
-  "open": 7866,
-  "new_today": 283,
-  "removed_today": 491,
+  "days_with_success": 23,
+  "open": 7856,
+  "new_today": 7,
+  "removed_today": 19,
   "sources": [
     {
       "name": "tyson",
-      "ok": true,
-      "count": 633
+      "ok": false,
+      "count": 0
     },
     {
       "name": "walmart",
-      "ok": true,
-      "count": 518
+      "ok": false,
+      "count": 0
     },
     {
       "name": "jbhunt",
-      "ok": true,
-      "count": 407
+      "ok": false,
+      "count": 0
     },
     {
       "name": "att",
-      "ok": true,
-      "count": 1051
+      "ok": false,
+      "count": 0
     },
     {
       "name": "mckesson",
-      "ok": true,
-      "count": 673
+      "ok": false,
+      "count": 0
     },
     {
       "name": "toyota",
-      "ok": true,
-      "count": 130
+      "ok": false,
+      "count": 0
     },
     {
       "name": "kimberlyclark",
-      "ok": true,
-      "count": 136
+      "ok": false,
+      "count": 0
     },
     {
       "name": "ti",
       "ok": true,
-      "count": 889
+      "count": 879
     },
     {
       "name": "rtx",
-      "ok": true,
-      "count": 341
+      "ok": false,
+      "count": 0
     },
     {
       "name": "kraftheinz",
-      "ok": true,
-      "count": 944
+      "ok": false,
+      "count": 0
     },
     {
       "name": "smucker",
-      "ok": true,
-      "count": 119
+      "ok": false,
+      "count": 0
     },
     {
       "name": "conagra",
-      "ok": true,
-      "count": 193
+      "ok": false,
+      "count": 0
     },
     {
       "name": "clorox",
-      "ok": true,
-      "count": 202
+      "ok": false,
+      "count": 0
     },
     {
       "name": "mondelez",
-      "ok": true,
-      "count": 1350
+      "ok": false,
+      "count": 0
     },
     {
       "name": "colliers",
-      "ok": true,
-      "count": 280
+      "ok": false,
+      "count": 0
     }
   ]
 }
