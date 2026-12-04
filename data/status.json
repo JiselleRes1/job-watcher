@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-03T13:33:38Z",
+  "run_time": "2026-12-04T19:45:58Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 24,
-  "open": 7855,
-  "new_today": 48,
-  "removed_today": 68,
+  "days_with_success": 25,
+  "open": 7844,
+  "new_today": 45,
+  "removed_today": 65,
   "sources": [
     {
       "name": "tyson",
@@ -18,8 +18,8 @@
     },
     {
       "name": "jbhunt",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 401
     },
     {
       "name": "att",
@@ -33,8 +33,8 @@
     },
     {
       "name": "toyota",
-      "ok": true,
-      "count": 131
+      "ok": false,
+      "count": 0
     },
     {
       "name": "kimberlyclark",
@@ -44,7 +44,7 @@
     {
       "name": "ti",
       "ok": true,
-      "count": 879
+      "count": 874
     },
     {
       "name": "rtx",
@@ -58,13 +58,13 @@
     },
     {
       "name": "smucker",
-      "ok": true,
-      "count": 112
+      "ok": false,
+      "count": 0
     },
     {
       "name": "conagra",
-      "ok": true,
-      "count": 198
+      "ok": false,
+      "count": 0
     },
     {
       "name": "clorox",
