@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-05T19:21:30Z",
+  "run_time": "2026-12-06T19:21:28Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 26,
-  "open": 7830,
-  "new_today": 14,
-  "removed_today": 33,
+  "days_with_success": 27,
+  "open": 7824,
+  "new_today": 66,
+  "removed_today": 81,
   "sources": [
     {
       "name": "tyson",
@@ -13,8 +13,8 @@
     },
     {
       "name": "walmart",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 514
     },
     {
       "name": "jbhunt",
@@ -34,7 +34,7 @@
     {
       "name": "toyota",
       "ok": true,
-      "count": 115
+      "count": 114
     },
     {
       "name": "kimberlyclark",
@@ -44,7 +44,7 @@
     {
       "name": "ti",
       "ok": true,
-      "count": 876
+      "count": 875
     },
     {
       "name": "rtx",
