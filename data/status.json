@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-10T01:33:45Z",
+  "run_time": "2026-12-11T04:28:29Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 29,
-  "open": 7823,
+  "days_with_success": 30,
+  "open": 7821,
   "new_today": 19,
-  "removed_today": 19,
+  "removed_today": 24,
   "sources": [
     {
       "name": "tyson",
@@ -34,7 +34,7 @@
     {
       "name": "toyota",
       "ok": true,
-      "count": 124
+      "count": 119
     },
     {
       "name": "kimberlyclark",
@@ -44,7 +44,7 @@
     {
       "name": "ti",
       "ok": true,
-      "count": 864
+      "count": 867
     },
     {
       "name": "rtx",
