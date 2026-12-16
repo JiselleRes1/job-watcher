@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-16T05:04:25Z",
+  "run_time": "2026-12-16T20:20:06Z",
   "sources": [
     {
       "name": "tyson",
@@ -15,8 +15,9 @@
     },
     {
       "name": "jbhunt",
-      "ok": true,
-      "count": 378
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "att",
@@ -32,9 +33,8 @@
     },
     {
       "name": "toyota",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 104
     },
     {
       "name": "kimberlyclark",
@@ -45,7 +45,7 @@
     {
       "name": "ti",
       "ok": true,
-      "count": 845
+      "count": 844
     },
     {
       "name": "rtx",
