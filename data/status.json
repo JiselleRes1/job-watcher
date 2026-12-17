@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-16T20:20:06Z",
+  "run_time": "2026-12-17T17:14:37Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 35,
-  "open": 7693,
-  "new_today": 21,
-  "removed_today": 38,
+  "days_with_success": 36,
+  "open": 7670,
+  "new_today": 38,
+  "removed_today": 71,
   "sources": [
     {
       "name": "tyson",
@@ -18,8 +18,8 @@
     },
     {
       "name": "jbhunt",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 373
     },
     {
       "name": "att",
@@ -34,7 +34,7 @@
     {
       "name": "toyota",
       "ok": true,
-      "count": 104
+      "count": 97
     },
     {
       "name": "kimberlyclark",
@@ -44,7 +44,7 @@
     {
       "name": "ti",
       "ok": true,
-      "count": 844
+      "count": 841
     },
     {
       "name": "rtx",
