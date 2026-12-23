@@ -1,0 +1,88 @@
+{
+  "run_time": "2026-12-23T17:56:27Z",
+  "sources": [
+    {
+      "name": "tyson",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "walmart",
+      "ok": true,
+      "count": 520
+    },
+    {
+      "name": "jbhunt",
+      "ok": true,
+      "count": 374
+    },
+    {
+      "name": "att",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "mckesson",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "toyota",
+      "ok": true,
+      "count": 94
+    },
+    {
+      "name": "kimberlyclark",
+      "ok": true,
+      "count": 138
+    },
+    {
+      "name": "ti",
+      "ok": true,
+      "count": 770
+    },
+    {
+      "name": "rtx",
+      "ok": true,
+      "count": 253
+    },
+    {
+      "name": "kraftheinz",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "smucker",
+      "ok": true,
+      "count": 98
+    },
+    {
+      "name": "conagra",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "clorox",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "mondelez",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "colliers",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
+}
