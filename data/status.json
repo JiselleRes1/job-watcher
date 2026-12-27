@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-26T16:52:53Z",
+  "run_time": "2026-12-27T17:25:20Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 45,
-  "open": 7571,
-  "new_today": 5,
-  "removed_today": 12,
+  "days_with_success": 46,
+  "open": 7565,
+  "new_today": 6,
+  "removed_today": 14,
   "sources": [
     {
       "name": "tyson",
@@ -13,13 +13,13 @@
     },
     {
       "name": "walmart",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 514
     },
     {
       "name": "jbhunt",
-      "ok": true,
-      "count": 370
+      "ok": false,
+      "count": 0
     },
     {
       "name": "att",
